@@ -220,10 +220,7 @@ theorem unit_appears : analyze 𝒜u [] [[pos w]] [[pos c, pos d], [pos a, pos y
 
 /-- **単位が、第二剪定期に、ふつうの場合と同じものになる例**。上の例に a∧b∧w を加え、前件を y∧w とする。
 第一剪定期のあと、後件は (c∧d)∨(a∧b∧y)∨(a∧b∧w) であり、単位は a∧b∧y だけである。第二剪定期には、前件 y∧w の下で、どちらも a∧b になる。
-単位は以後も分割しないので、後件は (c∧d)∨(a∧b) になる。選言肢を書く順番を変えても同じである(一般には `analyze_order_free`)。
-
-論文に付属する計算ツール(tool.zip)には、二つが同じものになったとき、先に書かれたほうの印だけを残す、という誤りがあった。
-そのため、下の二つ目の順番で書くと、a∨(c∧d) と答えた。修正版(tool_修正版.zip)は、どちらの順番でも、下と同じ答えを出す。 -/
+単位は以後も分割しないので、後件は (c∧d)∨(a∧b) になる。選言肢を書く順番を変えても同じである(一般には `analyze_order_free`)。 -/
 theorem unit_meets_ordinary_case :
     analyze 𝒜u [] [[pos y, pos w]] [[pos c, pos d], [pos a, pos y], [pos b, pos c], [pos a, pos b, pos w]] =
       [([[pos y, pos w]], [[[pos c, pos d]], [[pos b, pos a]]])] ∧

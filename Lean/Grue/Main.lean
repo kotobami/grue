@@ -58,7 +58,7 @@ end Setting
 
 variable {U τ : Type} [LE τ] [LT τ] [Std.IsLinearOrder τ] [Std.LawfulOrderLT τ]
 
-/-- **論文 §§2.2–5.1 の論証**。番号は、解説の「論証の流れ」と同じである。 -/
+/-- **論文 §§2.2–5.1 の論証**。 -/
 theorem argument (S : Setting U τ) :
     -- 1. 謎(§2.2):剪定しなければ、grue も緑と同じように C1–C3 を満たす。
     --    しかし、t以前には観測されないエメラルドがあるなら、二つの仮説は両立しない

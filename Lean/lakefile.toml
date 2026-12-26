@@ -1,8 +1,6 @@
 name = "Grue"
 version = "0.1.0"
 defaultTargets = ["Grue"]
-# ビルドの生成物(数MB)の置き場所。名前が .nosync で終わるフォルダを iCloud は同期しない。
-buildDir = ".lake/build.nosync"
 
 [[lean_lib]]
 name = "Grue"
